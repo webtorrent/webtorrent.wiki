@@ -1,6 +1,6 @@
 ## Week of Aug 4
 - [ ] Fix bittorrent-client stuttering
-- [ ] First webtorrent use-case: secure file transfer
+- [ ] First webtorrent use-case: secure file transfer ([instant.io](https://github.com/feross/instant.io))
   - [ ] [simple-peer](https://github.com/feross/simple-peer) improvements
     - [X] webrtc send binary data
     - [X] webrtc data channel as a stream
