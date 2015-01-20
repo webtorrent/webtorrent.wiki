@@ -1,8 +1,10 @@
 ### Project Goal
 
-Build a browser BitTorrent client that requires no install (no plugin/extension/etc.) and fully-interoperates with the regular BitTorrent network. Use WebRTC Data Channels for peer-to-peer transport.
+WebTorrent is a torrent client that works in the browser! YEP, THAT'S RIGHT. THE BROWSER. It's written completely in JavaScript – the language of the web – and uses WebRTC (data channels) for true peer-to-peer transport without browser plugins, extensions, or installations.
 
-Since WebTorrent is web-first, it's simple for users who do not understand .torrent files, magnet links, NATs, etc. By making BitTorrent easier, it will be accessible to new swathes of users who were previously intimidated, confused, or unwilling to install a program on their machine to participate.
+Imagine a peer-to-peer YouTube where viewers help to host the site's content. By making BitTorrent easier to use, we can get more people to participate and take the first steps to re-decentralizing the Internet.
+
+You can see WebTorrent in action and use it to send a file to a friend here: https://instant.io
 
 ### Interoperability with BitTorrent
 
