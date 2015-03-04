@@ -1,4 +1,4 @@
-# Why does browser downloading not work?
+## Why does browser downloading not work?
 
 It does work! But you can't just paste in any random magnet uri or .torrent file.
 
